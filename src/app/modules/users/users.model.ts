@@ -1,7 +1,9 @@
-import { model, Model, Schema } from 'mongoose'
+import { Schema, model, Model } from 'mongoose'
 import { IUser } from './users.interface'
 
-type UserModel = Model<IUser, object>
+// Optional: Define methods or statics later
+type UserModel = Model<IUser>
+
 const userSchema = new Schema<IUser>(
   {
     id: {
