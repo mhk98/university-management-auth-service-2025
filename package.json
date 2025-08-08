@@ -16,6 +16,12 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "prepare": "husky"
   },
+   "lint-staged": {
+    "**/*.{js,ts}": [
+      "eslint --fix",
+      "prettier --write"
+    ]
+  },
   "devDependencies": {
     "@eslint/js": "^9.32.0",
     "@types/cors": "^2.8.19",
